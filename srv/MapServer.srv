@@ -1,0 +1,8 @@
+uint32 cmd_name
+string map_name
+nav_msgs/OccupancyGrid map_data
+---
+uint32 err_code
+string err_msg
+string[] map_list
+nav_msgs/OccupancyGrid map_data

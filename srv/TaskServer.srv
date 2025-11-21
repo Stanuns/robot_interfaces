@@ -1,0 +1,8 @@
+uint32 cmd_type
+uint32 cmd_name
+string map_name
+string str_param
+geometry_msgs/Pose[] pose_list
+---
+uint32 err_code
+string err_msg

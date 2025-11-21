@@ -1,0 +1,5 @@
+uint32 cmd_name #1:开始跟踪 2:取消跟踪
+string target_name
+---
+uint32 err_code #True:执行成功 False:执行失败
+string err_msg

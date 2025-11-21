@@ -1,0 +1,5 @@
+uint32 cmd_name #8:开始OTA
+string str_param #ota包地址
+---
+bool result #True:执行成功 False:执行失败
+string message

@@ -1,0 +1,4 @@
+uint32 cmd_name #1:开始回充 2:取消回充
+---
+bool result #True:执行成功 False:执行失败
+string message

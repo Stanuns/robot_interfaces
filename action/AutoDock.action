@@ -1,0 +1,8 @@
+# Request
+uint8 req_state
+---
+# Result
+string res_state
+---
+# Feedback
+string curr_state

@@ -1,0 +1,13 @@
+uint32 cmd_type
+uint32 cmd_name
+float32[] speed_list
+geometry_msgs/Pose charge_pose
+float32 charge_threshold
+---
+uint32 err_code
+string err_msg
+string[] version_list
+float32[] speed_list
+geometry_msgs/Pose charge_pose
+float32 charge_threshold
+float32 battery_level

@@ -1,0 +1,9 @@
+uint8 START = 1
+uint8 STOP = 2
+uint8 RESTART = 3
+
+string node #ROS2 node name
+uint8 action #1:start 2:STOP 3:RESTART
+---
+bool success
+string message

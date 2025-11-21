@@ -1,0 +1,6 @@
+uint32 cmd_name #1:下发poses list 2:暂停 3：恢复 4：取消当前list 5:手动重定位(pose估计)
+geometry_msgs/Pose[] poses_list
+geometry_msgs/Pose pose_estimate
+---
+bool result #True:执行成功 False:执行失败
+string message

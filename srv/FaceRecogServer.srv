@@ -1,0 +1,9 @@
+uint32 action
+string person_name
+sensor_msgs/CompressedImage img
+std_msgs/Header request_header  
+---
+uint32 err_code
+string err_msg
+string[] name_list
+uint32[] bbox_list
